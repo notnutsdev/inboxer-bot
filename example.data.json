@@ -1,0 +1,16 @@
+{
+    "prefix": "!",
+    "statuses": [
+        "inboxer.lol",
+        "cats are cool"
+    ],
+
+    "support_server": "https://discord.gg/bGMyVhdeHh",
+    "website": "https://inboxer.lol",
+    "github": "https://github.com/notnutsdev/inboxer",
+
+    "main_guild_id": 1508781906248863764,
+
+    "suggestion_channel_id": 1508986731158831114,
+    "welcome_channel_id": 1508781907041718395
+}
