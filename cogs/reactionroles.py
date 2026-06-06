@@ -98,7 +98,7 @@ class RRMenuSend(discord.ui.ChannelSelect):
         channel = interaction.guild.get_channel(int(interaction.data['values'][0]))
         view = discord.ui.View(timeout=None)
         roles = rr_data[interaction.guild.id]['roles']
-        custom_message = rr_data[interaction.guild.id].get("custom_message") if rr_data[interaction.guild.id].get("custom_message") else "## Click the buttons bellow to get the following roles:\n" + '\n'.join(['- ' + r.mention for r in roles])
+        custom_message = rr_data[interaction.guild.id].get("custom_message") if rr_data[interaction.guild.id].get("custom_message") else "### Click the buttons bellow to get the following roles:\n" + '\n'.join(['- ' + r.mention for r in roles])
 
         for role in roles:
             view.add_item(
